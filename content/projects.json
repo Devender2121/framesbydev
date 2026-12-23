@@ -97,8 +97,8 @@
       "id": "jayan-one",
       "group": "social",
       "title": "Jayan One",
-      "client": "Jayan One",
-      "description": "Launch and lifestyle posts for a boutique residential project in North Bengaluru. Warm daylight, quiet luxury and one clear message per post.",
+      "client": "Jayan One (Jayan Homes)",
+      "description": "Everything for a boutique residential project in North Bengaluru: launch and lifestyle posts, the Infrastructure Watch series, festive posts where the “one” logo becomes the idea, and bilingual English–Kannada print banners.",
       "tools": "Photoshop, Illustrator",
       "year": "2026",
       "layout": "grid",
@@ -123,20 +123,7 @@
           "title": "More Privacy",
           "client": "Jayan One",
           "image": "images/works/pf-jayan-one-04.jpg"
-        }
-      ]
-    },
-    {
-      "id": "jayan-infra",
-      "group": "social",
-      "title": "Jayan One · Infrastructure Watch",
-      "client": "Jayan One",
-      "description": "A research-led series that turns real news on metro, roads and airport access into reasons to buy, with every fact sourced on the post.",
-      "tools": "Photoshop, Illustrator",
-      "year": "2026",
-      "layout": "grid",
-      "fit": false,
-      "items": [
+        },
         {
           "title": "Infrastructure Watch · Metro",
           "client": "Jayan One",
@@ -151,38 +138,53 @@
           "title": "Connectivity Story",
           "client": "Jayan One",
           "image": "images/works/pf-jayan-infra-03.jpg"
+        },
+        {
+          "title": "Ganesh Chaturthi · Bappa One",
+          "client": "Jayan One",
+          "image": "images/works/pf-jayan-festive-01.jpg"
+        },
+        {
+          "title": "Engineer’s Day",
+          "client": "Jayan One",
+          "image": "images/works/pf-jayan-festive-02.jpg"
+        },
+        {
+          "title": "Space to Breathe · Privacy to Cherish",
+          "client": "Jayan One",
+          "image": "images/works/pf-jayan-print-01.jpg"
+        },
+        {
+          "title": "A Lifestyle · English",
+          "client": "Jayan One",
+          "image": "images/works/pf-jayan-print-02.jpg"
+        },
+        {
+          "title": "A Lifestyle · Kannada",
+          "client": "Jayan One",
+          "image": "images/works/pf-jayan-print-03.jpg"
         }
       ]
     },
     {
-      "id": "jayan-festive",
+      "id": "anvita",
       "group": "social",
-      "title": "Jayan One Festive · Anvita Ivana",
-      "client": "Jayan One · Anvita",
-      "description": "Festival posts where the brand is the idea (the “one” logo hides Bappa), plus launch posts for Anvita’s Ivana towers near ORR Exit 2.",
+      "title": "Anvita Ivana",
+      "client": "Anvita",
+      "description": "Launch posts for Anvita’s Ivana towers near ORR Exit 2.",
       "tools": "Photoshop, Illustrator",
       "year": "2026",
       "layout": "grid",
       "fit": false,
       "items": [
         {
-          "title": "Ganesh Chaturthi · Bappa One",
-          "client": "Jayan One · Anvita",
-          "image": "images/works/pf-jayan-festive-01.jpg"
-        },
-        {
-          "title": "Engineer’s Day",
-          "client": "Jayan One · Anvita",
-          "image": "images/works/pf-jayan-festive-02.jpg"
-        },
-        {
           "title": "Anvita Ivana · Ready to move",
-          "client": "Jayan One · Anvita",
+          "client": "Anvita",
           "image": "images/works/pf-jayan-festive-03.jpg"
         },
         {
           "title": "Anvita Ivana · Move in now",
-          "client": "Jayan One · Anvita",
+          "client": "Anvita",
           "image": "images/works/pf-jayan-festive-04.jpg"
         }
       ]
@@ -785,34 +787,6 @@
           "title": "Sri Medha · CMA batch pamphlet",
           "client": "Sitaare · Ieken · Sri Medha",
           "image": "images/works/pf-flyers-03.jpg"
-        }
-      ]
-    },
-    {
-      "id": "jayan-print",
-      "group": "print",
-      "title": "Jayan One · Print Banners",
-      "client": "Jayan One",
-      "description": "Bilingual print banners for a boutique residential project in North Bengaluru: one lifestyle message, a hero render and a strong contact strip.",
-      "tools": "Photoshop, Illustrator",
-      "year": "2026",
-      "layout": "grid",
-      "fit": false,
-      "items": [
-        {
-          "title": "Space to Breathe · Privacy to Cherish",
-          "client": "Jayan One",
-          "image": "images/works/pf-jayan-print-01.jpg"
-        },
-        {
-          "title": "A Lifestyle · English",
-          "client": "Jayan One",
-          "image": "images/works/pf-jayan-print-02.jpg"
-        },
-        {
-          "title": "A Lifestyle · Kannada",
-          "client": "Jayan One",
-          "image": "images/works/pf-jayan-print-03.jpg"
         }
       ]
     },
