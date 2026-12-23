@@ -1,6 +1,6 @@
 {
   "hero": {
-    "tag": "Sr. Graphic & Motion Designer · Open to work",
+    "tag": "AI Creative Designer · Open to work",
     "greeting": "Hi, I'm",
     "name": "Devender Babu",
     "lead": "I design social media campaigns, hoardings, newspaper ads and logos that help hospitals, auto dealers, schools and real-estate brands get noticed.",
@@ -20,7 +20,7 @@
     "heading": "Get to know me!",
     "text": "I'm a Hyderabad designer with eight years in agencies and in-house teams. I work in Telugu and English, and I handle everything from a single festival post to a full hoarding campaign, plus motion and 3D mockups.",
     "name": "Devender Babu Perla",
-    "role": "Sr. Graphic Designer, ResoMax Technologies",
+    "role": "AI Creative Designer, ResoMax Technologies",
     "location": "Hyderabad, Telangana",
     "email": "devenderbabu9@gmail.com",
     "languages": "Telugu, Hindi, English"
@@ -32,7 +32,7 @@
       "icon": "🗂️"
     },
     {
-      "value": "6",
+      "value": "5",
       "label": "Companies worked with",
       "icon": "🏢"
     },
@@ -145,7 +145,7 @@
   ],
   "experience": [
     {
-      "role": "Senior Graphic Designer",
+      "role": "AI Creative Designer",
       "company": "ResoMax Technologies",
       "dates": "Jul 2026 – Present",
       "current": true
@@ -153,7 +153,7 @@
     {
       "role": "Senior Graphic Designer",
       "company": "Vimta Labs Limited",
-      "dates": "May 2025 – 2026",
+      "dates": "May 2025 – Jun 2026",
       "current": false
     },
     {
@@ -163,7 +163,7 @@
       "current": false
     },
     {
-      "role": "Senior Graphic Designer",
+      "role": "Graphic Designer",
       "company": "BMS Wellnest",
       "dates": "Apr 2020 – Jul 2023",
       "current": false
@@ -171,13 +171,7 @@
     {
       "role": "Graphic Designer",
       "company": "Pragathi Media Solutions",
-      "dates": "Sep 2019 – Mar 2020",
-      "current": false
-    },
-    {
-      "role": "Jr. Graphic Designer",
-      "company": "Mittal Packaging Pvt Ltd",
-      "dates": "Mar 2018 – Sep 2019",
+      "dates": "Mar 2018 – Mar 2020",
       "current": false
     }
   ],
