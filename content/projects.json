@@ -1,251 +1,899 @@
 {
   "projects": [
     {
-      "id": "health",
+      "id": "logofolio",
+      "group": "brand",
+      "title": "LogoFolio",
+      "client": "LSTI, ResoMax, Creative Geek, Chocoholik",
+      "description": "Four logos shown the way they live: the clean mark, building signage, visiting cards and one brand-specific mockup each.",
+      "tools": "Illustrator",
+      "year": "2025 – 2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Logo",
+          "client": "LSTI · Laxmmi Sai Tractors & Implements",
+          "image": "images/works/pf-logofolio-01.jpg"
+        },
+        {
+          "title": "Building signage",
+          "client": "LSTI · Laxmmi Sai Tractors & Implements",
+          "image": "images/works/pf-logofolio-02.jpg"
+        },
+        {
+          "title": "Visiting cards",
+          "client": "LSTI · Laxmmi Sai Tractors & Implements",
+          "image": "images/works/pf-logofolio-03.jpg"
+        },
+        {
+          "title": "T-shirt",
+          "client": "LSTI · Laxmmi Sai Tractors & Implements",
+          "image": "images/works/pf-logofolio-04.jpg"
+        },
+        {
+          "title": "Logo",
+          "client": "ResoMax",
+          "image": "images/works/pf-logofolio-05.jpg"
+        },
+        {
+          "title": "Building signage",
+          "client": "ResoMax",
+          "image": "images/works/pf-logofolio-06.jpg"
+        },
+        {
+          "title": "Visiting cards",
+          "client": "ResoMax",
+          "image": "images/works/pf-logofolio-07.jpg"
+        },
+        {
+          "title": "Hoarding",
+          "client": "ResoMax",
+          "image": "images/works/pf-logofolio-08.jpg"
+        },
+        {
+          "title": "Logo",
+          "client": "Creative Geek",
+          "image": "images/works/pf-logofolio-09.jpg"
+        },
+        {
+          "title": "Building signage",
+          "client": "Creative Geek",
+          "image": "images/works/pf-logofolio-10.jpg"
+        },
+        {
+          "title": "Visiting cards",
+          "client": "Creative Geek",
+          "image": "images/works/pf-logofolio-11.jpg"
+        },
+        {
+          "title": "Social media post",
+          "client": "Creative Geek",
+          "image": "images/works/pf-logofolio-12.jpg"
+        },
+        {
+          "title": "Logo",
+          "client": "Chocoholik",
+          "image": "images/works/pf-logofolio-13.jpg"
+        },
+        {
+          "title": "Building signage",
+          "client": "Chocoholik",
+          "image": "images/works/pf-logofolio-14.jpg"
+        },
+        {
+          "title": "Visiting cards",
+          "client": "Chocoholik",
+          "image": "images/works/pf-logofolio-15.jpg"
+        },
+        {
+          "title": "Gift boxes",
+          "client": "Chocoholik",
+          "image": "images/works/pf-logofolio-16.jpg"
+        }
+      ]
+    },
+    {
+      "id": "jayan-one",
       "group": "social",
-      "title": "Social Media Designs for Healthcare",
-      "client": "Sanjivi, Krishna, Vignata IVF, AHRAR",
-      "description": "Festival greetings, awareness days, treatment launches and carousel posts for hospitals and fertility clinics across Andhra Pradesh and Telangana.",
+      "title": "Jayan One",
+      "client": "Jayan One",
+      "description": "Launch and lifestyle posts for a boutique residential project in North Bengaluru. Warm daylight, quiet luxury and one clear message per post.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Launch",
+          "client": "Jayan One",
+          "image": "images/works/pf-jayan-one-01.jpg"
+        },
+        {
+          "title": "No Shared Walls",
+          "client": "Jayan One",
+          "image": "images/works/pf-jayan-one-02.jpg"
+        },
+        {
+          "title": "Light. Air. Space",
+          "client": "Jayan One",
+          "image": "images/works/pf-jayan-one-03.jpg"
+        },
+        {
+          "title": "More Privacy",
+          "client": "Jayan One",
+          "image": "images/works/pf-jayan-one-04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "jayan-infra",
+      "group": "social",
+      "title": "Jayan One · Infrastructure Watch",
+      "client": "Jayan One",
+      "description": "A research-led series that turns real news on metro, roads and airport access into reasons to buy, with every fact sourced on the post.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Infrastructure Watch · Metro",
+          "client": "Jayan One",
+          "image": "images/works/pf-jayan-infra-01.jpg"
+        },
+        {
+          "title": "Signal-Free to the Airport",
+          "client": "Jayan One",
+          "image": "images/works/pf-jayan-infra-02.jpg"
+        },
+        {
+          "title": "Connectivity Story",
+          "client": "Jayan One",
+          "image": "images/works/pf-jayan-infra-03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "jayan-festive",
+      "group": "social",
+      "title": "Jayan One Festive · Anvita Ivana",
+      "client": "Jayan One · Anvita",
+      "description": "Festival posts where the brand is the idea (the “one” logo hides Bappa), plus launch posts for Anvita’s Ivana towers near ORR Exit 2.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Ganesh Chaturthi · Bappa One",
+          "client": "Jayan One · Anvita",
+          "image": "images/works/pf-jayan-festive-01.jpg"
+        },
+        {
+          "title": "Engineer’s Day",
+          "client": "Jayan One · Anvita",
+          "image": "images/works/pf-jayan-festive-02.jpg"
+        },
+        {
+          "title": "Anvita Ivana · Ready to move",
+          "client": "Jayan One · Anvita",
+          "image": "images/works/pf-jayan-festive-03.jpg"
+        },
+        {
+          "title": "Anvita Ivana · Move in now",
+          "client": "Jayan One · Anvita",
+          "image": "images/works/pf-jayan-festive-04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "hyd-sriman",
+      "group": "social",
+      "title": "Hyderabad Conventions · Sriman",
+      "client": "Hyderabad Conventions · Sriman",
+      "description": "Premium, calm layouts for wedding and event venues: soft light, generous space and elegant serif type.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Experience the Venue · sketch to real",
+          "client": "Hyderabad Conventions · Sriman",
+          "image": "images/works/pf-hyd-sriman-01.jpg"
+        },
+        {
+          "title": "December is Filling Up",
+          "client": "Hyderabad Conventions · Sriman",
+          "image": "images/works/pf-hyd-sriman-02.jpg"
+        },
+        {
+          "title": "Reserve Yours",
+          "client": "Hyderabad Conventions · Sriman",
+          "image": "images/works/pf-hyd-sriman-03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sitaare-festive",
+      "group": "social",
+      "title": "Sitaare Gold & Diamonds · Festive",
+      "client": "Sitaare Gold & Diamonds",
+      "description": "Offer-led festive campaigns: rich reds, gold type and a clear offer hierarchy.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Bangaru Utsavam · key visual",
+          "client": "Sitaare Gold & Diamonds",
+          "image": "images/works/pf-sitaare-festive-01.jpg"
+        },
+        {
+          "title": "Pay 10% Advance",
+          "client": "Sitaare Gold & Diamonds",
+          "image": "images/works/pf-sitaare-festive-02.jpg"
+        },
+        {
+          "title": "No Parking Trouble",
+          "client": "Sitaare Gold & Diamonds",
+          "image": "images/works/pf-sitaare-festive-03.jpg"
+        },
+        {
+          "title": "Grand Ashadam Sale",
+          "client": "Sitaare Gold & Diamonds",
+          "image": "images/works/pf-sitaare-festive-04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sitaare-craft",
+      "group": "social",
+      "title": "Sitaare · Craft & The Blue Edition",
+      "client": "Sitaare Gold & Diamonds",
+      "description": "Product-led posts that let the jewellery shine, with the blue velvet series and the brand ambassador at the centre.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Engineers Day · miniature craftsmen",
+          "client": "Sitaare Gold & Diamonds",
+          "image": "images/works/pf-sitaare-craft-01.jpg"
+        },
+        {
+          "title": "Radiance Around Your Wrist",
+          "client": "Sitaare Gold & Diamonds",
+          "image": "images/works/pf-sitaare-craft-02.jpg"
+        },
+        {
+          "title": "Grand Ashadam Sale · blue edition",
+          "client": "Sitaare Gold & Diamonds",
+          "image": "images/works/pf-sitaare-craft-03.jpg"
+        },
+        {
+          "title": "Elegance That Shines Within",
+          "client": "Sitaare Gold & Diamonds",
+          "image": "images/works/pf-sitaare-craft-04.jpg"
+        },
+        {
+          "title": "A Closer Look at Brilliance",
+          "client": "Sitaare Gold & Diamonds",
+          "image": "images/works/pf-sitaare-craft-05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vsh",
+      "group": "social",
+      "title": "Venkata Saai Honda",
+      "client": "Venkata Saai Honda",
+      "description": "Dealership campaigns that mix emotion with offers. Children’s Day shows a son copying his father, helmet first.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Children’s Day · They copy everything you do",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-01.jpg"
+        },
+        {
+          "title": "Mega Sales & Service Carnival",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-02.jpg"
+        },
+        {
+          "title": "Dussehra & Diwali Offer",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "jolly-tk",
+      "group": "social",
+      "title": "Jolly Chai · Theeyani Kanuka",
+      "client": "Jolly Chai · Theeyani Kanuka",
+      "description": "A witty, local voice for a chai brand and a warm, traditional look for a sweets and gifting brand.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Theeyani Kanuka · Thamboolam combo",
+          "client": "Jolly Chai · Theeyani Kanuka",
+          "image": "images/works/pf-jolly-tk-01.jpg"
+        },
+        {
+          "title": "Falling Toast · 1/2",
+          "client": "Jolly Chai · Theeyani Kanuka",
+          "image": "images/works/pf-jolly-tk-02.jpg"
+        },
+        {
+          "title": "Falling Toast · 2/2",
+          "client": "Jolly Chai · Theeyani Kanuka",
+          "image": "images/works/pf-jolly-tk-03.jpg"
+        },
+        {
+          "title": "Chai Order Cheddama?",
+          "client": "Jolly Chai · Theeyani Kanuka",
+          "image": "images/works/pf-jolly-tk-04.jpg"
+        },
+        {
+          "title": "Fresh Ingredients",
+          "client": "Jolly Chai · Theeyani Kanuka",
+          "image": "images/works/pf-jolly-tk-05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ieken",
+      "group": "social",
+      "title": "Ieken Future School",
+      "client": "Ieken Future School",
+      "description": "Bright, friendly school content: day stories, parent tips and a scholarship campaign.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Engineer’s Day · story",
+          "client": "Ieken Future School",
+          "image": "images/works/pf-ieken-01.jpg"
+        },
+        {
+          "title": "Friendship Day · story",
+          "client": "Ieken Future School",
+          "image": "images/works/pf-ieken-02.jpg"
+        },
+        {
+          "title": "Parent Tip · 15-Minute Rule",
+          "client": "Ieken Future School",
+          "image": "images/works/pf-ieken-03.jpg"
+        },
+        {
+          "title": "iSPARK Scholarship",
+          "client": "Ieken Future School",
+          "image": "images/works/pf-ieken-04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "hospitals",
+      "group": "social",
+      "title": "Hospitals & Clinics",
+      "client": "Hospitals & clinics",
+      "description": "Awareness and day posts for hospitals and specialists, made to explain clearly and still stand out in the feed.",
       "tools": "Photoshop, Illustrator",
       "year": "2023 – 2025",
       "layout": "grid",
       "fit": false,
       "items": [
         {
-          "title": "Robotic hip replacement",
-          "client": "Sanjivi Hospitals",
-          "image": "images/works/health-01.jpg"
+          "title": "Envision Lasik · Sports Eye Safety",
+          "client": "Hospitals & clinics",
+          "image": "images/works/pf-hospitals-01.jpg"
         },
         {
-          "title": "Women's Day",
-          "client": "Sanjivi Hospitals",
-          "image": "images/works/health-02.jpg"
+          "title": "World Heart Day",
+          "client": "Hospitals & clinics",
+          "image": "images/works/pf-hospitals-02.jpg"
         },
         {
-          "title": "Rheumatoid Arthritis Day",
-          "client": "Sanjivi Hospitals",
-          "image": "images/works/health-03.jpg"
+          "title": "Ovarian Cancer Awareness",
+          "client": "Hospitals & clinics",
+          "image": "images/works/pf-hospitals-03.jpg"
         },
         {
-          "title": "Maha Shivratri",
-          "client": "Vignata Fertility & IVF",
-          "image": "images/works/health-04.jpg"
+          "title": "Girl Child Day",
+          "client": "Hospitals & clinics",
+          "image": "images/works/pf-hospitals-04.jpg"
         },
         {
-          "title": "World Hemophilia Day",
-          "client": "Vignata Fertility & IVF",
-          "image": "images/works/health-05.jpg"
+          "title": "Genetic Screening",
+          "client": "Hospitals & clinics",
+          "image": "images/works/pf-hospitals-05.jpg"
         },
         {
-          "title": "First IVF consultation",
-          "client": "Vignata Fertility & IVF",
-          "image": "images/works/health-06.jpg"
+          "title": "Srih Skin Clinic",
+          "client": "Hospitals & clinics",
+          "image": "images/works/pf-hospitals-06.jpg"
         },
         {
-          "title": "Now open in Vijayawada",
-          "client": "Krishna Hospitals",
-          "image": "images/works/health-07.jpg"
-        },
-        {
-          "title": "Maha Shivratri",
-          "client": "Krishna Hospitals",
-          "image": "images/works/health-08.jpg"
-        },
-        {
-          "title": "World TB Day",
-          "client": "Krishna Hospitals",
-          "image": "images/works/health-09.jpg"
-        },
-        {
-          "title": "Thyroid Awareness Month",
-          "client": "Sanjivi Hospitals",
-          "image": "images/works/health-10.jpg"
-        },
-        {
-          "title": "Robotic knee replacement",
-          "client": "Sanjivi Hospitals",
-          "image": "images/works/health-11.jpg"
-        },
-        {
-          "title": "Cardiac sciences",
-          "client": "AHRAR Hospital",
-          "image": "images/works/health-12.jpg"
-        },
-        {
-          "title": "Maha Shivratri",
-          "client": "Vignata Fertility & IVF",
-          "image": "images/works/health-13.jpg"
-        },
-        {
-          "title": "Struggles of infertility",
-          "client": "Vignata Fertility & IVF",
-          "image": "images/works/health-14.jpg"
-        },
-        {
-          "title": "Monsoon flu carousel · 1",
-          "client": "AHRAR Hospital",
-          "image": "images/works/health-15.jpg"
-        },
-        {
-          "title": "Monsoon flu carousel · 2",
-          "client": "AHRAR Hospital",
-          "image": "images/works/health-16.jpg"
-        },
-        {
-          "title": "Monsoon flu carousel · 3",
-          "client": "AHRAR Hospital",
-          "image": "images/works/health-17.jpg"
+          "title": "Dr. Sneha Kovi · HIFU",
+          "client": "Hospitals & clinics",
+          "image": "images/works/pf-hospitals-07.jpg"
         }
       ]
     },
     {
-      "id": "realestate",
-      "group": "social",
-      "title": "Social Media Designs for Real Estate",
-      "client": "Harihara Estates, Sri Sai Soukya, Ramachandra Brothers",
-      "description": "Launch posts, festival greetings and furniture offers for real-estate developers and a furniture showroom.",
-      "tools": "Photoshop",
-      "year": "2023 – 2024",
-      "layout": "grid",
-      "fit": false,
-      "items": [
-        {
-          "title": "Sofa cum bed",
-          "client": "Ramachandra Brothers",
-          "image": "images/works/realestate-01.jpg"
-        },
-        {
-          "title": "Living luxury",
-          "client": "Harihara · Sri Sai Soukya",
-          "image": "images/works/realestate-02.jpg"
-        },
-        {
-          "title": "Gandhi Jayanti",
-          "client": "Harihara Estates",
-          "image": "images/works/realestate-03.jpg"
-        }
-      ]
-    },
-    {
-      "id": "education",
-      "group": "social",
-      "title": "Social Media Designs for Education",
-      "client": "Acharya, Accurate Academy, Kiran School",
-      "description": "Admission campaigns, crash-course promotions and IIT-NEET foundation posts for colleges and schools.",
+      "id": "dz-life",
+      "group": "digital",
+      "title": "DZ Life · Web Banners",
+      "client": "DZ Life",
+      "description": "Website and campaign banners for a wellness brand: soft natural light, ingredient-led product shots and calm serif headlines.",
       "tools": "Photoshop, Illustrator",
-      "year": "2022 – 2024",
+      "year": "2026",
       "layout": "grid",
-      "fit": false,
-      "items": [
-        {
-          "title": "IIT-NEET foundation",
-          "client": "Accurate Academy",
-          "image": "images/works/education-01.jpg"
-        },
-        {
-          "title": "Summer bridge course",
-          "client": "Acharya",
-          "image": "images/works/education-02.jpg"
-        },
-        {
-          "title": "EAPCET crash course",
-          "client": "Acharya",
-          "image": "images/works/education-03.jpg"
-        },
-        {
-          "title": "Admissions open",
-          "client": "Kiran International School",
-          "image": "images/works/education-04.jpg"
-        }
-      ]
-    },
-    {
-      "id": "auto",
-      "group": "social",
-      "title": "Automotive Campaigns",
-      "client": "Tata Motors, Toyota, Honda dealers",
-      "description": "Vehicle launches, carnival offers and Telugu newspaper ads for automobile dealerships.",
-      "tools": "Photoshop, InDesign",
-      "year": "2023 – 2024",
-      "layout": "grid",
-      "fit": false,
-      "items": [
-        {
-          "title": "Grand launch",
-          "client": "Borra Honda",
-          "image": "images/works/auto-01.jpg"
-        },
-        {
-          "title": "Mega Carnival",
-          "client": "Toyota · Borra Auto",
-          "image": "images/works/auto-02.jpg"
-        },
-        {
-          "title": "Tata Intra launch",
-          "client": "Jasper Industries · newspaper",
-          "image": "images/works/auto-03.jpg"
-        },
-        {
-          "title": "Tata Ace Gold & Petrol",
-          "client": "Dhanvi Motors · newspaper",
-          "image": "images/works/auto-04.jpg"
-        }
-      ]
-    },
-    {
-      "id": "food",
-      "group": "social",
-      "title": "Food, Hospitality & Lifestyle",
-      "client": "Suruchi, hotel brunches, CWS One",
-      "description": "Sweet-shop product posts, hotel brunch promotions and co-working space creatives.",
-      "tools": "Photoshop",
-      "year": "2020 – 2023",
-      "layout": "grid",
-      "fit": false,
-      "items": [
-        {
-          "title": "Doctors' Brunch",
-          "client": "Hospitality",
-          "image": "images/works/food-01.jpg"
-        },
-        {
-          "title": "World Mental Health Day",
-          "client": "CWS One",
-          "image": "images/works/food-02.jpg"
-        },
-        {
-          "title": "Cashew Burfi",
-          "client": "Suruchi",
-          "image": "images/works/food-03.jpg"
-        },
-        {
-          "title": "Mysurpak",
-          "client": "Suruchi",
-          "image": "images/works/food-04.jpg"
-        },
-        {
-          "title": "Sunday immune boosters brunch",
-          "client": "Hospitality",
-          "image": "images/works/food-05.jpg"
-        },
-        {
-          "title": "Social-distance seating",
-          "client": "CWS One",
-          "image": "images/works/food-06.jpg"
-        }
-      ]
-    },
-    {
-      "id": "logos",
-      "group": "brand",
-      "title": "LogoFolio",
-      "client": "Brand identities",
-      "description": "Five brand identities. Open a logo to see its colours, logo variations, stationery and marketing collateral.",
-      "tools": "Illustrator",
-      "year": "2019 – 2025",
-      "layout": "brands",
       "fit": true,
-      "items": []
+      "items": [
+        {
+          "title": "Natural Care · G Wash",
+          "client": "DZ Life",
+          "image": "images/works/pf-dz-life-01.jpg"
+        },
+        {
+          "title": "Natural Care · ingredient layout",
+          "client": "DZ Life",
+          "image": "images/works/pf-dz-life-02.jpg"
+        },
+        {
+          "title": "Modern Wellness · product range",
+          "client": "DZ Life",
+          "image": "images/works/pf-dz-life-03.jpg"
+        },
+        {
+          "title": "Modern Wellness · alternate",
+          "client": "DZ Life",
+          "image": "images/works/pf-dz-life-04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "hyone-checklist",
+      "group": "social",
+      "title": "HY-ONE · The Host’s Checklist (carousel)",
+      "client": "HY-ONE Convention",
+      "description": "Six slides that turn 500+ weddings of experience into the questions every host worries about, with one tab system across all slides.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Host’s Checklist (cover)",
+          "client": "HY-ONE Convention",
+          "image": "images/works/pf-hyone-checklist-01.jpg"
+        },
+        {
+          "title": "Parking & Access",
+          "client": "HY-ONE Convention",
+          "image": "images/works/pf-hyone-checklist-02.jpg"
+        },
+        {
+          "title": "VIPs & Hospitality",
+          "client": "HY-ONE Convention",
+          "image": "images/works/pf-hyone-checklist-03.jpg"
+        },
+        {
+          "title": "Food & Service",
+          "client": "HY-ONE Convention",
+          "image": "images/works/pf-hyone-checklist-04.jpg"
+        },
+        {
+          "title": "Timelines",
+          "client": "HY-ONE Convention",
+          "image": "images/works/pf-hyone-checklist-05.jpg"
+        },
+        {
+          "title": "We’ve answered these 500 times",
+          "client": "HY-ONE Convention",
+          "image": "images/works/pf-hyone-checklist-06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vsh-journey",
+      "group": "social",
+      "title": "Venkata Saai Honda · Your Honda Journey (carousel)",
+      "client": "Venkata Saai Honda",
+      "description": "Six slides that walk a buyer from the showroom door to after-sales service, held together by one red arch frame.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Journey Starts Here",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-journey-01.jpg"
+        },
+        {
+          "title": "Explore Models",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-journey-02.jpg"
+        },
+        {
+          "title": "Understand Requirements",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-journey-03.jpg"
+        },
+        {
+          "title": "Finance",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-journey-04.jpg"
+        },
+        {
+          "title": "Delivery Day",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-journey-05.jpg"
+        },
+        {
+          "title": "Service Support",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-journey-06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vsh-first",
+      "group": "social",
+      "title": "Venkata Saai Honda · First Two-Wheeler (carousel)",
+      "client": "Venkata Saai Honda",
+      "description": "A three-slide buying guide for first-time riders: big decision, the right ride, and the questions people forget.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Big Decision",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-first-01.jpg"
+        },
+        {
+          "title": "Know Your Ride",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-first-02.jpg"
+        },
+        {
+          "title": "Ask What People Forget",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-first-03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "lsti-crop",
+      "group": "social",
+      "title": "Laxmmi Sai Tractors · Right Crop, Right Implement (carousel)",
+      "client": "Laxmmi Sai Tractors",
+      "description": "A bilingual Telugu–English carousel that matches each Rabi crop to the right implement.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Right Crop. Right Implement",
+          "client": "Laxmmi Sai Tractors",
+          "image": "images/works/pf-lsti-crop-01.jpg"
+        },
+        {
+          "title": "Maize",
+          "client": "Laxmmi Sai Tractors",
+          "image": "images/works/pf-lsti-crop-02.jpg"
+        },
+        {
+          "title": "Bengal Gram",
+          "client": "Laxmmi Sai Tractors",
+          "image": "images/works/pf-lsti-crop-03.jpg"
+        },
+        {
+          "title": "Paddy",
+          "client": "Laxmmi Sai Tractors",
+          "image": "images/works/pf-lsti-crop-04.jpg"
+        },
+        {
+          "title": "Contact",
+          "client": "Laxmmi Sai Tractors",
+          "image": "images/works/pf-lsti-crop-05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "lsti-seasons",
+      "group": "social",
+      "title": "Laxmmi Sai Tractors · Seasons (carousel)",
+      "client": "Laxmmi Sai Tractors",
+      "description": "A three-slide after-harvest service carousel, plus a Telugu post launching the dealer’s website for farmers.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Harvest Done",
+          "client": "Laxmmi Sai Tractors",
+          "image": "images/works/pf-lsti-seasons-01.jpg"
+        },
+        {
+          "title": "Right Care",
+          "client": "Laxmmi Sai Tractors",
+          "image": "images/works/pf-lsti-seasons-02.jpg"
+        },
+        {
+          "title": "Book Service",
+          "client": "Laxmmi Sai Tractors",
+          "image": "images/works/pf-lsti-seasons-03.jpg"
+        },
+        {
+          "title": "Raithanna · website launch",
+          "client": "Laxmmi Sai Tractors",
+          "image": "images/works/pf-lsti-seasons-04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "health-explainers",
+      "group": "social",
+      "title": "Healthcare Explainers (carousel)",
+      "client": "Ahrar Hospital · awareness",
+      "description": "Medical information made simple and friendly: an illustrated flu carousel and an awareness series with a swipe-for-symptoms flow.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2023 – 2025",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Monsoon flu · 1/3",
+          "client": "Ahrar Hospital · awareness",
+          "image": "images/works/pf-health-explainers-01.jpg"
+        },
+        {
+          "title": "Monsoon flu · 2/3",
+          "client": "Ahrar Hospital · awareness",
+          "image": "images/works/pf-health-explainers-02.jpg"
+        },
+        {
+          "title": "Monsoon flu · 3/3",
+          "client": "Ahrar Hospital · awareness",
+          "image": "images/works/pf-health-explainers-03.jpg"
+        },
+        {
+          "title": "Ovarian awareness · 1/2",
+          "client": "Ahrar Hospital · awareness",
+          "image": "images/works/pf-health-explainers-04.jpg"
+        },
+        {
+          "title": "Ovarian awareness · 2/2",
+          "client": "Ahrar Hospital · awareness",
+          "image": "images/works/pf-health-explainers-05.jpg"
+        },
+        {
+          "title": "Devnar Foundation for the Blind",
+          "client": "Ahrar Hospital · awareness",
+          "image": "images/works/pf-health-explainers-06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "packaging",
+      "group": "print",
+      "title": "Gift Boxes & Packaging",
+      "client": "Vimta Labs · Rama Home Foods",
+      "description": "Three corporate Diwali gift box options for Vimta Labs, and a 250 gsm box-top dieline for Rama Home Foods.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2025 – 2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Vimta · gift box · option 1",
+          "client": "Vimta Labs · Rama Home Foods",
+          "image": "images/works/pf-packaging-01.jpg"
+        },
+        {
+          "title": "Vimta · option 2",
+          "client": "Vimta Labs · Rama Home Foods",
+          "image": "images/works/pf-packaging-02.jpg"
+        },
+        {
+          "title": "Vimta · option 3",
+          "client": "Vimta Labs · Rama Home Foods",
+          "image": "images/works/pf-packaging-03.jpg"
+        },
+        {
+          "title": "Rama Home Foods · box-top dieline",
+          "client": "Vimta Labs · Rama Home Foods",
+          "image": "images/works/pf-packaging-04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "hoardings",
+      "group": "print",
+      "title": "Hoardings & Standees",
+      "client": "Ramachandra Brothers · Saijyothi · Envision",
+      "description": "Large-format work built for print at full size: a hoarding and standees.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2023 – 2025",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Ramachandra Brothers · hoarding",
+          "client": "Ramachandra Brothers · Saijyothi · Envision",
+          "image": "images/works/pf-hoardings-01.jpg"
+        },
+        {
+          "title": "Saijyothi Eye Hospital · standee",
+          "client": "Ramachandra Brothers · Saijyothi · Envision",
+          "image": "images/works/pf-hoardings-02.jpg"
+        },
+        {
+          "title": "Envision Lasik · standee",
+          "client": "Ramachandra Brothers · Saijyothi · Envision",
+          "image": "images/works/pf-hoardings-03.jpg"
+        },
+        {
+          "title": "Envision Lasik · standee",
+          "client": "Ramachandra Brothers · Saijyothi · Envision",
+          "image": "images/works/pf-hoardings-04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "flyers",
+      "group": "print",
+      "title": "Flyers & Pamphlets",
+      "client": "Sitaare · Ieken · Sri Medha",
+      "description": "A4 print for retail, education and coaching: an anniversary sale flyer, a school admissions flyer and a batch pamphlet.",
+      "tools": "Photoshop, Illustrator",
+      "year": "",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Sitaare · 1st Anniversary flyer",
+          "client": "Sitaare · Ieken · Sri Medha",
+          "image": "images/works/pf-flyers-01.jpg"
+        },
+        {
+          "title": "Ieken · Admissions 2027–28",
+          "client": "Sitaare · Ieken · Sri Medha",
+          "image": "images/works/pf-flyers-02.jpg"
+        },
+        {
+          "title": "Sri Medha · CMA batch pamphlet",
+          "client": "Sitaare · Ieken · Sri Medha",
+          "image": "images/works/pf-flyers-03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "jayan-print",
+      "group": "print",
+      "title": "Jayan One · Print Banners",
+      "client": "Jayan One",
+      "description": "Bilingual print banners for a boutique residential project in North Bengaluru: one lifestyle message, a hero render and a strong contact strip.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Space to Breathe · Privacy to Cherish",
+          "client": "Jayan One",
+          "image": "images/works/pf-jayan-print-01.jpg"
+        },
+        {
+          "title": "A Lifestyle · English",
+          "client": "Jayan One",
+          "image": "images/works/pf-jayan-print-02.jpg"
+        },
+        {
+          "title": "A Lifestyle · Kannada",
+          "client": "Jayan One",
+          "image": "images/works/pf-jayan-print-03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "by-the-lake",
+      "group": "print",
+      "title": "By The Lake · Farm Plot Banners",
+      "client": "By The Lake",
+      "description": "Banners for luxury farm plots beside Himayat Sagar Lake: soft sky, family moments and an elegant script headline.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Family moments",
+          "client": "By The Lake",
+          "image": "images/works/pf-by-the-lake-01.jpg"
+        },
+        {
+          "title": "Lakeside living",
+          "client": "By The Lake",
+          "image": "images/works/pf-by-the-lake-02.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ispark-vaaradhi",
+      "group": "print",
+      "title": "Flyers · iSPARK & Vaaradhi Generics",
+      "client": "Ieken · Vaaradhi Generics",
+      "description": "A4 flyers for a school scholarship drive and a generic-medicine pharmacy: bold offers, clear benefits and a quick-scan contact strip.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Ieken · iSPARK scholarship · front",
+          "client": "Ieken · Vaaradhi Generics",
+          "image": "images/works/pf-ispark-vaaradhi-01.jpg"
+        },
+        {
+          "title": "Ieken · Admissions 2027–28 · back",
+          "client": "Ieken · Vaaradhi Generics",
+          "image": "images/works/pf-ispark-vaaradhi-02.jpg"
+        },
+        {
+          "title": "Vaaradhi Generics · A4 flyer",
+          "client": "Ieken · Vaaradhi Generics",
+          "image": "images/works/pf-ispark-vaaradhi-03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vimta-stalls",
+      "group": "print",
+      "title": "Vimta Labs · Exhibition Stalls",
+      "client": "Vimta Labs",
+      "description": "Stall design and 3D visualisation for trade expos, with a matching event backdrop.",
+      "tools": "Photoshop, Illustrator",
+      "year": "2025",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Bharat Nutraverse Expo 2025 · 3 views",
+          "client": "Vimta Labs",
+          "image": "images/works/pf-vimta-stalls-01.jpg"
+        },
+        {
+          "title": "E&E Testing · mobility stall",
+          "client": "Vimta Labs",
+          "image": "images/works/pf-vimta-stalls-02.jpg"
+        },
+        {
+          "title": "Event backdrop",
+          "client": "Vimta Labs",
+          "image": "images/works/pf-vimta-stalls-03.jpg"
+        }
+      ]
     },
     {
       "id": "illus",
@@ -277,87 +925,6 @@
           "title": "Girl in a cap",
           "client": "Creative Geek",
           "image": "images/works/illus-04.jpg"
-        }
-      ]
-    },
-    {
-      "id": "outdoor",
-      "group": "print",
-      "title": "Hoardings & Outdoor",
-      "client": "Sri Sai Soukya, Sanjivi, Ramachandra Brothers",
-      "description": "Large-format hoardings in Telugu and English for real-estate projects, hospitals and retail showrooms, shown on roadside hoarding mockups. Open one and tap Original to see the flat artwork.",
-      "tools": "Photoshop, CorelDRAW",
-      "year": "2023 – 2025",
-      "layout": "grid",
-      "fit": false,
-      "items": [
-        {
-          "title": "Step into luxury living",
-          "client": "Sri Sai Soukya",
-          "image": "images/works/outdoor-01.jpg",
-          "original": "images/works/outdoor-01-flat.jpg"
-        },
-        {
-          "title": "3 acres, 185 flats",
-          "client": "Sri Sai Soukya",
-          "image": "images/works/outdoor-02.jpg",
-          "original": "images/works/outdoor-02-flat.jpg"
-        },
-        {
-          "title": "Robotic knee surgery (Telugu)",
-          "client": "Sanjivi Hospitals",
-          "image": "images/works/outdoor-03.jpg",
-          "original": "images/works/outdoor-03-flat.jpg"
-        },
-        {
-          "title": "Mega furniture showroom",
-          "client": "Ramachandra Brothers",
-          "image": "images/works/outdoor-04.jpg",
-          "original": "images/works/outdoor-04-flat.jpg"
-        },
-        {
-          "title": "Robotic knee replacement (Telugu)",
-          "client": "Sanjivi Hospitals",
-          "image": "images/works/outdoor-05.jpg",
-          "original": "images/works/outdoor-05-flat.jpg"
-        }
-      ]
-    },
-    {
-      "id": "print",
-      "group": "print",
-      "title": "Newspaper Ads & Brochures",
-      "client": "Apollo Diagnostics, ITC, Tirupati Enterprises",
-      "description": "Press ads and brochures laid out for print, including Telugu newspaper insertions.",
-      "tools": "InDesign, Illustrator",
-      "year": "2020 – 2025",
-      "layout": "grid",
-      "fit": false,
-      "items": [
-        {
-          "title": "Tender sale & Women's Day",
-          "client": "ITC · Omega Hospitals",
-          "image": "images/works/print-01.jpg"
-        },
-        {
-          "title": "Celebration ad",
-          "client": "Telugu newspaper",
-          "image": "images/works/print-02.jpg"
-        },
-        {
-          "title": "Price match",
-          "client": "Tirupati Enterprises",
-          "image": "images/works/print-03.jpg"
-        },
-        {
-          "title": "Newborn screening",
-          "client": "Apollo Diagnostics",
-          "image": "images/works/print-04.jpg"
-        },
-        {
-          "title": "Health deserves a closer view",
-          "client": "Apollo Diagnostics",
-          "image": "images/works/print-05.jpg"
         }
       ]
     },
