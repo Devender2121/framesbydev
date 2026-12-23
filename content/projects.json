@@ -293,7 +293,7 @@
       "group": "social",
       "title": "Venkata Saai Honda",
       "client": "Venkata Saai Honda",
-      "description": "Dealership campaigns that mix emotion with offers. Children’s Day shows a son copying his father, helmet first.",
+      "description": "Dealership posts and carousels: emotional campaign posts and offers, a six-slide Honda Journey from showroom to service, and a three-slide first two-wheeler buying guide.",
       "tools": "Photoshop, Illustrator",
       "year": "2026",
       "layout": "grid",
@@ -313,6 +313,51 @@
           "title": "Dussehra & Diwali Offer",
           "client": "Venkata Saai Honda",
           "image": "images/works/pf-vsh-03.jpg"
+        },
+        {
+          "title": "Journey Starts Here",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-journey-01.jpg"
+        },
+        {
+          "title": "Explore Models",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-journey-02.jpg"
+        },
+        {
+          "title": "Understand Requirements",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-journey-03.jpg"
+        },
+        {
+          "title": "Finance",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-journey-04.jpg"
+        },
+        {
+          "title": "Delivery Day",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-journey-05.jpg"
+        },
+        {
+          "title": "Service Support",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-journey-06.jpg"
+        },
+        {
+          "title": "Big Decision",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-first-01.jpg"
+        },
+        {
+          "title": "Know Your Ride",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-first-02.jpg"
+        },
+        {
+          "title": "Ask What People Forget",
+          "client": "Venkata Saai Honda",
+          "image": "images/works/pf-vsh-first-03.jpg"
         }
       ]
     },
@@ -512,82 +557,11 @@
       ]
     },
     {
-      "id": "vsh-journey",
-      "group": "social",
-      "title": "Venkata Saai Honda · Your Honda Journey (carousel)",
-      "client": "Venkata Saai Honda",
-      "description": "Six slides that walk a buyer from the showroom door to after-sales service, held together by one red arch frame.",
-      "tools": "Photoshop, Illustrator",
-      "year": "2026",
-      "layout": "grid",
-      "fit": false,
-      "items": [
-        {
-          "title": "Journey Starts Here",
-          "client": "Venkata Saai Honda",
-          "image": "images/works/pf-vsh-journey-01.jpg"
-        },
-        {
-          "title": "Explore Models",
-          "client": "Venkata Saai Honda",
-          "image": "images/works/pf-vsh-journey-02.jpg"
-        },
-        {
-          "title": "Understand Requirements",
-          "client": "Venkata Saai Honda",
-          "image": "images/works/pf-vsh-journey-03.jpg"
-        },
-        {
-          "title": "Finance",
-          "client": "Venkata Saai Honda",
-          "image": "images/works/pf-vsh-journey-04.jpg"
-        },
-        {
-          "title": "Delivery Day",
-          "client": "Venkata Saai Honda",
-          "image": "images/works/pf-vsh-journey-05.jpg"
-        },
-        {
-          "title": "Service Support",
-          "client": "Venkata Saai Honda",
-          "image": "images/works/pf-vsh-journey-06.jpg"
-        }
-      ]
-    },
-    {
-      "id": "vsh-first",
-      "group": "social",
-      "title": "Venkata Saai Honda · First Two-Wheeler (carousel)",
-      "client": "Venkata Saai Honda",
-      "description": "A three-slide buying guide for first-time riders: big decision, the right ride, and the questions people forget.",
-      "tools": "Photoshop, Illustrator",
-      "year": "2026",
-      "layout": "grid",
-      "fit": false,
-      "items": [
-        {
-          "title": "Big Decision",
-          "client": "Venkata Saai Honda",
-          "image": "images/works/pf-vsh-first-01.jpg"
-        },
-        {
-          "title": "Know Your Ride",
-          "client": "Venkata Saai Honda",
-          "image": "images/works/pf-vsh-first-02.jpg"
-        },
-        {
-          "title": "Ask What People Forget",
-          "client": "Venkata Saai Honda",
-          "image": "images/works/pf-vsh-first-03.jpg"
-        }
-      ]
-    },
-    {
       "id": "lsti-crop",
       "group": "social",
-      "title": "Laxmmi Sai Tractors · Right Crop, Right Implement (carousel)",
+      "title": "Laxmmi Sai Tractors (John Deere)",
       "client": "Laxmmi Sai Tractors",
-      "description": "A bilingual Telugu–English carousel that matches each Rabi crop to the right implement.",
+      "description": "Bilingual Telugu–English posts and carousels for a John Deere dealer: the Right Crop, Right Implement series, an after-harvest service carousel and the website launch post.",
       "tools": "Photoshop, Illustrator",
       "year": "2026",
       "layout": "grid",
@@ -617,20 +591,7 @@
           "title": "Contact",
           "client": "Laxmmi Sai Tractors",
           "image": "images/works/pf-lsti-crop-05.jpg"
-        }
-      ]
-    },
-    {
-      "id": "lsti-seasons",
-      "group": "social",
-      "title": "Laxmmi Sai Tractors · Seasons (carousel)",
-      "client": "Laxmmi Sai Tractors",
-      "description": "A three-slide after-harvest service carousel, plus a Telugu post launching the dealer’s website for farmers.",
-      "tools": "Photoshop, Illustrator",
-      "year": "2026",
-      "layout": "grid",
-      "fit": false,
-      "items": [
+        },
         {
           "title": "Harvest Done",
           "client": "Laxmmi Sai Tractors",
