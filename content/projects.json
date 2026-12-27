@@ -94,6 +94,280 @@
       ]
     },
     {
+      "id": "kravo-brand",
+      "group": "brand",
+      "title": "Kravo · Brand Identity",
+      "client": "Kravo Oat Cookies",
+      "description": "Full brand identity for Kravo oat cookies — a hand-cut logo with an underline under the “a”, a nine-flavour colour system, typography, patterns and the brand guideline pages. Crafted to be Craved.",
+      "tools": "Illustrator, Photoshop, AI tools",
+      "year": "2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "Kravo · Cover",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-brand-01.jpg"
+        },
+        {
+          "title": "The brand",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-brand-02.jpg"
+        },
+        {
+          "title": "The logo",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-brand-03.jpg"
+        },
+        {
+          "title": "Logo anatomy",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-brand-04.jpg"
+        },
+        {
+          "title": "Logo colourways",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-brand-05.jpg"
+        },
+        {
+          "title": "Colour system",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-brand-06.jpg"
+        },
+        {
+          "title": "Typography",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-brand-07.jpg"
+        },
+        {
+          "title": "Patterns",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-brand-08.jpg"
+        },
+        {
+          "title": "Product photography",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-brand-09.jpg"
+        },
+        {
+          "title": "Label system",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-brand-10.jpg"
+        },
+        {
+          "title": "Nine flavour labels",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-brand-11.jpg"
+        },
+        {
+          "title": "Jars",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-brand-12.jpg"
+        },
+        {
+          "title": "The full range",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-brand-13.jpg"
+        },
+        {
+          "title": "Bags & gift box",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-brand-14.jpg"
+        },
+        {
+          "title": "Cards & stickers",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-brand-15.jpg"
+        },
+        {
+          "title": "Print & outdoor",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-brand-16.jpg"
+        },
+        {
+          "title": "Social media",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-brand-17.jpg"
+        },
+        {
+          "title": "Website concept",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-brand-18.jpg"
+        },
+        {
+          "title": "Web banner set",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-brand-19.jpg"
+        },
+        {
+          "title": "Thank you",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-brand-20.jpg"
+        }
+      ]
+    },
+    {
+      "id": "kravo-packaging",
+      "group": "print",
+      "title": "Kravo · Jar Labels & Packaging",
+      "client": "Kravo Oat Cookies",
+      "description": "A label system for nine oat-cookie flavours — one stripe colour per flavour — plus jar renders, carry bags, gift box, cards and stickers.",
+      "tools": "Illustrator, Photoshop, 3D mockups",
+      "year": "2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "The full range · nine jars",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-pack-01.jpg"
+        },
+        {
+          "title": "Jars · Granola, Classic, Ragi & Pista",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-pack-02.jpg"
+        },
+        {
+          "title": "Classic jar",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-pack-03.jpg"
+        },
+        {
+          "title": "Almond & Cashew jar",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-pack-04.jpg"
+        },
+        {
+          "title": "Ragi & Pista jar",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-pack-05.jpg"
+        },
+        {
+          "title": "Mixed Berries jar",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-pack-06.jpg"
+        },
+        {
+          "title": "Label · Classic",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-pack-07.jpg"
+        },
+        {
+          "title": "Label · Cinnamon",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-pack-08.jpg"
+        },
+        {
+          "title": "Label · Choco Chip",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-pack-09.jpg"
+        },
+        {
+          "title": "Label · Granola",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-pack-10.jpg"
+        },
+        {
+          "title": "Label · Mixed Berries",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-pack-11.jpg"
+        },
+        {
+          "title": "Label · Ragi & Pista",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-pack-12.jpg"
+        },
+        {
+          "title": "Label · Almond & Cashew",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-pack-13.jpg"
+        },
+        {
+          "title": "Label · Apple & Cinnamon",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-pack-14.jpg"
+        },
+        {
+          "title": "Label · ABC",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-pack-15.jpg"
+        },
+        {
+          "title": "Bags & gift box",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-pack-16.jpg"
+        },
+        {
+          "title": "Thank-you card, business cards & stickers",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-pack-17.jpg"
+        }
+      ]
+    },
+    {
+      "id": "kravo-social",
+      "group": "social",
+      "title": "Kravo · Social Media Launch",
+      "client": "Kravo Oat Cookies",
+      "description": "A launch feed for Kravo — one cookie, one idea and one flavour colour per post, with line-drawn characters and real food photography.",
+      "tools": "Photoshop, Illustrator, AI tools",
+      "year": "2026",
+      "layout": "grid",
+      "fit": false,
+      "items": [
+        {
+          "title": "You came for one cookie…",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-social-01.jpg"
+        },
+        {
+          "title": "Classic oat cookies",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-social-02.jpg"
+        },
+        {
+          "title": "Ragi & Pista",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-social-03.jpg"
+        },
+        {
+          "title": "Granola · Pure Joy",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-social-04.jpg"
+        },
+        {
+          "title": "Cinnamon oat cookie",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-social-05.jpg"
+        },
+        {
+          "title": "A little nutty, a lot kravable",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-social-06.jpg"
+        },
+        {
+          "title": "Mixed Berries",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-social-07.jpg"
+        },
+        {
+          "title": "Made for one bite…",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-social-08.jpg"
+        },
+        {
+          "title": "Almonds & Cashews",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-social-09.jpg"
+        },
+        {
+          "title": "Some cravings deserve better",
+          "client": "Kravo Oat Cookies",
+          "image": "images/works/pf-kravo-social-10.jpg"
+        }
+      ]
+    },
+    {
       "id": "jayan-one",
       "group": "social",
       "title": "Jayan One",

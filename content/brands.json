@@ -1,6 +1,26 @@
 {
   "brands": [
     {
+      "name": "Kravo",
+      "industry": "Oat cookies · Food & bakery",
+      "headline": "Crafted to be Craved.",
+      "website": "www.thekravo.in",
+      "logo": "images/brands/kravo.png",
+      "logo_white": "images/brands/kravo-white.png",
+      "primary": "#5D1527",
+      "dark": "#3A0D18",
+      "accent": "#F9B826",
+      "tint": "#FDF6E5",
+      "mockups": [
+        "card",
+        "letter",
+        "envelope",
+        "sign",
+        "post",
+        "id"
+      ]
+    },
+    {
       "name": "Bhagawati Enterprises",
       "industry": "Trading & supplies",
       "headline": "Trusted supplies, delivered on time.",
