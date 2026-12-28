@@ -137,7 +137,7 @@ a{color:inherit}
 .tool i{width:42px;height:42px;border-radius:10px;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:16px}
 
 /* WORK */
-.work{padding-block:56px 20px}.vimta .vlead{max-width:640px;margin-top:10px;opacity:.75;line-height:1.6}
+.work{padding-block:56px 20px}.vimta .vlead{max-width:640px;margin-top:10px;opacity:.75;line-height:1.6}.vsub{margin-top:40px}.masonry.rows{columns:auto!important;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:start}.masonry.rows .mitem{margin:0!important}@media(max-width:900px){.masonry.rows{grid-template-columns:repeat(2,1fr)}}.vsub-h{display:flex;align-items:baseline;gap:12px;margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid rgba(127,127,127,.2)}.vsub-h h3{font-size:1.35rem;margin:0}.vsub-h small{opacity:.6;font-weight:600}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
 .chip{font-family:inherit;font-size:12.5px;font-weight:600;color:var(--muted);background:var(--card);border:1px solid var(--line);border-radius:30px;padding:8px 14px;cursor:pointer;display:inline-flex;gap:6px;align-items:center;transition:color .25s,background .25s,border-color .25s,transform .25s var(--ease)}
 .chip small{font-size:11px;color:var(--violet);font-weight:700}
@@ -586,10 +586,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <section class="work vimta" id="vimta">
   <div class="wrap">
     <div class="sec-head row rv">
-      <div><span class="pill">Client spotlight · Vimta Labs</span><h2>Vimta · Social media &amp; printing works</h2><p class="vlead">Two years of in-house design for Vimta Labs, a contract research and testing organisation in Hyderabad: event campaigns, technical carousels, animated posts, flyers, brochures, stalls and event branding.</p></div>
+      <div><span class="pill">Client spotlight · Vimta Labs</span><h2>Vimta · Social media &amp; printing works</h2><p class="vlead">Two years of in-house design for Vimta Labs, a contract research and testing organisation in Hyderabad: event campaigns, technical carousels, flyers, brochures, stalls and event branding.</p></div>
     </div>
-    <div class="filters" role="group" aria-label="Filter Vimta work" id="vfilters"></div>
-    <div class="pgrid" id="vgrid"></div>
+    <div id="vsubs"></div>
   </div>
 </section>
 
@@ -787,20 +786,18 @@ function renderP(anim,L,G,grid){
 }
 renderP(false);
 
-/* Vimta Labs section: its own filters and grid, same cards and viewer */
+/* Vimta Labs section: one section, a sub-section per kind of work */
 (function(){
-  const sec=document.getElementById('vimta'),vg=document.getElementById('vgrid'),vf=document.getElementById('vfilters');
+  const sec=document.getElementById('vimta'),box=document.getElementById('vsubs');
   if(!sec)return; if(!VLIVE.length){sec.hidden=true;const l=document.querySelector('a[href="#vimta"]');l&&l.parentNode.remove();return;}
-  const VG=[['all','All Vimta work'],['v-social','Social media posts'],['v-carousel','Carousels'],['v-video','Videos'],['v-print','Printing works']].filter(([k])=>k==='all'||VLIVE.some(p=>p.g===k));
-  let vgrp='all';
-  VG.forEach(([k,l])=>{
-    const L=k==='all'?VLIVE:VLIVE.filter(p=>p.g===k),n=L.reduce((a,p)=>a+p.items.length,0);
-    const b=document.createElement('button');b.type='button';b.className='chip';
-    b.innerHTML=l+' <small>'+n+'</small>';b.setAttribute('aria-pressed',k==='all');
-    b.onclick=()=>{vgrp=k;vf.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));renderP(true,VLIVE,vgrp,vg)};
-    vf.appendChild(b);
+  [['v-social','Social media posts'],['v-carousel','Carousels'],['v-print','Printing works']].forEach(([k,l])=>{
+    const L=VLIVE.filter(p=>p.g===k);if(!L.length)return;
+    const n=L.reduce((a,p)=>a+p.items.length,0);
+    const w=document.createElement('div');w.className='vsub';
+    w.innerHTML='<div class="vsub-h"><h3></h3><small>'+n+' designs</small></div><div class="pgrid"></div>';
+    w.querySelector('h3').textContent=l;box.appendChild(w);
+    renderP(false,L,'all',w.querySelector('.pgrid'));
   });
-  renderP(false,VLIVE,'all',vg);
 })();
 
 
@@ -879,7 +876,7 @@ function openP(p){
   document.getElementById('pvcount').textContent=p.items.length+(p.video?' videos':p.layout==='brands'?' brands':' designs');
   const f=document.getElementById('pvf');f.innerHTML='';
   [['Client',p.cl],['Tools',p.tools],['Year',p.yr]].forEach(([k,v])=>{const s=document.createElement('span');s.innerHTML='<b></b>';s.firstChild.textContent=v;s.append(k);f.appendChild(s)});
-  pvm.querySelectorAll('.spin').forEach(s=>s._stop&&s._stop());pvm.innerHTML='';pvm.className=p.layout==='brands'?'lgrid':p.layout==='spin'?'spins':'masonry';
+  pvm.querySelectorAll('.spin').forEach(s=>s._stop&&s._stop());pvm.innerHTML='';pvm.className=p.layout==='brands'?'lgrid':p.layout==='spin'?'spins':p.g==='v-carousel'?'masonry rows':'masonry';
   if(p.layout==='spin'){p.items.forEach((it,i)=>pvm.appendChild(makeSpin(it,i)));}
   else 
   if(p.layout==='brands'){BRANDS.forEach((br,i)=>{const c=document.createElement('button');c.type='button';c.className='lcard';c.style.animationDelay=(i*70)+'ms';c.setAttribute('aria-label','Open '+br.n+' branding');c.innerHTML='<span class="lb-art" style="background:'+br.t+'"><img src="'+br.logo+'" alt=""><span class="sw"><i style="background:'+br.p+'"></i><i style="background:'+br.a+'"></i><i style="background:'+br.d+'"></i></span></span><span class="row"><span><b></b><small></small></span><em>View branding →</em></span>';c.querySelector('b').textContent=br.n;c.querySelector('small').textContent=br.ind;c.onclick=()=>openBrand(i);pvm.appendChild(c)});}

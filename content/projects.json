@@ -207,167 +207,6 @@
       ]
     },
     {
-      "id": "kravo-packaging",
-      "group": "print",
-      "title": "Kravo · Jar Labels & Packaging",
-      "client": "Kravo Oat Cookies",
-      "description": "A label system for nine oat-cookie flavours — one stripe colour per flavour — plus jar renders, carry bags, gift box, cards and stickers.",
-      "tools": "Illustrator, Photoshop, 3D mockups",
-      "year": "2026",
-      "layout": "grid",
-      "fit": false,
-      "items": [
-        {
-          "title": "The full range · nine jars",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-pack-01.jpg"
-        },
-        {
-          "title": "Jars · Granola, Classic, Ragi & Pista",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-pack-02.jpg"
-        },
-        {
-          "title": "Classic jar",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-pack-03.jpg"
-        },
-        {
-          "title": "Almond & Cashew jar",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-pack-04.jpg"
-        },
-        {
-          "title": "Ragi & Pista jar",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-pack-05.jpg"
-        },
-        {
-          "title": "Mixed Berries jar",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-pack-06.jpg"
-        },
-        {
-          "title": "Label · Classic",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-pack-07.jpg"
-        },
-        {
-          "title": "Label · Cinnamon",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-pack-08.jpg"
-        },
-        {
-          "title": "Label · Choco Chip",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-pack-09.jpg"
-        },
-        {
-          "title": "Label · Granola",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-pack-10.jpg"
-        },
-        {
-          "title": "Label · Mixed Berries",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-pack-11.jpg"
-        },
-        {
-          "title": "Label · Ragi & Pista",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-pack-12.jpg"
-        },
-        {
-          "title": "Label · Almond & Cashew",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-pack-13.jpg"
-        },
-        {
-          "title": "Label · Apple & Cinnamon",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-pack-14.jpg"
-        },
-        {
-          "title": "Label · ABC",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-pack-15.jpg"
-        },
-        {
-          "title": "Bags & gift box",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-pack-16.jpg"
-        },
-        {
-          "title": "Thank-you card, business cards & stickers",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-pack-17.jpg"
-        }
-      ]
-    },
-    {
-      "id": "kravo-social",
-      "group": "social",
-      "title": "Kravo · Social Media Launch",
-      "client": "Kravo Oat Cookies",
-      "description": "A launch feed for Kravo — one cookie, one idea and one flavour colour per post, with line-drawn characters and real food photography.",
-      "tools": "Photoshop, Illustrator, AI tools",
-      "year": "2026",
-      "layout": "grid",
-      "fit": false,
-      "items": [
-        {
-          "title": "You came for one cookie…",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-social-01.jpg"
-        },
-        {
-          "title": "Classic oat cookies",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-social-02.jpg"
-        },
-        {
-          "title": "Ragi & Pista",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-social-03.jpg"
-        },
-        {
-          "title": "Granola · Pure Joy",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-social-04.jpg"
-        },
-        {
-          "title": "Cinnamon oat cookie",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-social-05.jpg"
-        },
-        {
-          "title": "A little nutty, a lot kravable",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-social-06.jpg"
-        },
-        {
-          "title": "Mixed Berries",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-social-07.jpg"
-        },
-        {
-          "title": "Made for one bite…",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-social-08.jpg"
-        },
-        {
-          "title": "Almonds & Cashews",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-social-09.jpg"
-        },
-        {
-          "title": "Some cravings deserve better",
-          "client": "Kravo Oat Cookies",
-          "image": "images/works/pf-kravo-social-10.jpg"
-        }
-      ]
-    },
-    {
       "id": "jayan-one",
       "group": "social",
       "title": "Jayan One",
@@ -1162,7 +1001,14 @@
       "year": "2020 – 2025",
       "layout": "grid",
       "fit": false,
-      "items": []
+      "items": [
+        {
+          "title": "Vimta Labs · Sankranti animated post",
+          "client": "Vimta Labs",
+          "image": "images/works/pf-vimta-video-01.jpg",
+          "video": "images/videos/vimta-sankranti.mp4"
+        }
+      ]
     },
     {
       "id": "vimta-bioasia",
@@ -1359,177 +1205,101 @@
       ]
     },
     {
-      "id": "vimta-c-inhal",
+      "id": "vimta-carousels",
       "section": "vimta",
       "group": "v-carousel",
-      "title": "Carousel · Inhalation Bioanalysis",
+      "title": "Vimta · Carousels",
       "client": "Vimta Labs",
-      "description": "Three-slide carousel on Vimta’s inhalation (DPI, MDI and nasal spray) clinical and bioanalytical expertise.",
+      "description": "All Vimta carousels in one place, slide by slide: Inhalation Bioanalysis, Dapagliflozin & Metformin, Upstream Process Improvement, EMC Testing for Defence & Aerospace, and MOSH & MOAH Food Testing.",
       "tools": "Photoshop, Illustrator",
       "year": "2025 – 2026",
       "layout": "grid",
       "fit": false,
       "items": [
         {
-          "title": "1 · Proven expertise",
+          "title": "Inhalation Bioanalysis · 1 · Proven expertise",
           "client": "Vimta Labs",
           "image": "images/works/pf-vimta-c-inhal-01.jpg"
         },
         {
-          "title": "2 · Our expertise",
+          "title": "Inhalation Bioanalysis · 2 · Our expertise",
           "client": "Vimta Labs",
           "image": "images/works/pf-vimta-c-inhal-02.jpg"
         },
         {
-          "title": "3 · Partner with us",
+          "title": "Inhalation Bioanalysis · 3 · Partner with us",
           "client": "Vimta Labs",
           "image": "images/works/pf-vimta-c-inhal-03.jpg"
-        }
-      ]
-    },
-    {
-      "id": "vimta-c-dapa",
-      "section": "vimta",
-      "group": "v-carousel",
-      "title": "Carousel · Dapagliflozin & Metformin",
-      "client": "Vimta Labs",
-      "description": "Four-slide technical carousel: the method, the challenge, the solution and the call to action.",
-      "tools": "Photoshop, Illustrator",
-      "year": "2025 – 2026",
-      "layout": "grid",
-      "fit": false,
-      "items": [
+        },
         {
-          "title": "1 · The method",
+          "title": "Dapagliflozin & Metformin · 1 · The method",
           "client": "Vimta Labs",
           "image": "images/works/pf-vimta-c-dapa-01.jpg"
         },
         {
-          "title": "2 · The challenge",
+          "title": "Dapagliflozin & Metformin · 2 · The challenge",
           "client": "Vimta Labs",
           "image": "images/works/pf-vimta-c-dapa-02.jpg"
         },
         {
-          "title": "3 · The solution",
+          "title": "Dapagliflozin & Metformin · 3 · The solution",
           "client": "Vimta Labs",
           "image": "images/works/pf-vimta-c-dapa-03.jpg"
         },
         {
-          "title": "4 · Reach out",
+          "title": "Dapagliflozin & Metformin · 4 · Reach out",
           "client": "Vimta Labs",
           "image": "images/works/pf-vimta-c-dapa-04.jpg"
-        }
-      ]
-    },
-    {
-      "id": "vimta-c-upstream",
-      "section": "vimta",
-      "group": "v-carousel",
-      "title": "Carousel · Upstream Process Improvement",
-      "client": "Vimta Labs",
-      "description": "Four-slide Biologics Division case carousel — problem, plan, resolution strategy and expected outcome.",
-      "tools": "Photoshop, Illustrator",
-      "year": "2025 – 2026",
-      "layout": "grid",
-      "fit": false,
-      "items": [
+        },
         {
-          "title": "1 · Problem statement",
+          "title": "Upstream Process Improvement · 1 · Problem statement",
           "client": "Vimta Labs",
           "image": "images/works/pf-vimta-c-upstream-01.jpg"
         },
         {
-          "title": "2 · Activities planned",
+          "title": "Upstream Process Improvement · 2 · Activities planned",
           "client": "Vimta Labs",
           "image": "images/works/pf-vimta-c-upstream-02.jpg"
         },
         {
-          "title": "3 · Resolution strategy",
+          "title": "Upstream Process Improvement · 3 · Resolution strategy",
           "client": "Vimta Labs",
           "image": "images/works/pf-vimta-c-upstream-03.jpg"
         },
         {
-          "title": "4 · Expected outcome",
+          "title": "Upstream Process Improvement · 4 · Expected outcome",
           "client": "Vimta Labs",
           "image": "images/works/pf-vimta-c-upstream-04.jpg"
-        }
-      ]
-    },
-    {
-      "id": "vimta-c-emc",
-      "section": "vimta",
-      "group": "v-carousel",
-      "title": "Carousel · EMC Testing for Defence & Aerospace",
-      "client": "Vimta Labs",
-      "description": "Four-slide carousel for the E&E division’s EMC and environmental testing services.",
-      "tools": "Photoshop, Illustrator",
-      "year": "2025 – 2026",
-      "layout": "grid",
-      "fit": false,
-      "items": [
+        },
         {
-          "title": "1 · Why it matters",
+          "title": "EMC Testing for Defence & Aerospace · 1 · Why it matters",
           "client": "Vimta Labs",
           "image": "images/works/pf-vimta-c-emc-01.jpg"
         },
         {
-          "title": "2 · Why choose Vimta",
+          "title": "EMC Testing for Defence & Aerospace · 2 · Why choose Vimta",
           "client": "Vimta Labs",
           "image": "images/works/pf-vimta-c-emc-02.jpg"
         },
         {
-          "title": "3 · Our services",
+          "title": "EMC Testing for Defence & Aerospace · 3 · Our services",
           "client": "Vimta Labs",
           "image": "images/works/pf-vimta-c-emc-03.jpg"
         },
         {
-          "title": "4 · Connect with us",
+          "title": "EMC Testing for Defence & Aerospace · 4 · Connect with us",
           "client": "Vimta Labs",
           "image": "images/works/pf-vimta-c-emc-04.jpg"
-        }
-      ]
-    },
-    {
-      "id": "vimta-c-mosh",
-      "section": "vimta",
-      "group": "v-carousel",
-      "title": "Carousel · MOSH & MOAH Food Testing",
-      "client": "Vimta Labs",
-      "description": "Two-slide Food Division carousel on mineral-oil contaminants and Vimta’s testing solutions.",
-      "tools": "Photoshop, Illustrator",
-      "year": "2025 – 2026",
-      "layout": "grid",
-      "fit": false,
-      "items": [
+        },
         {
-          "title": "1 · The risk",
+          "title": "MOSH & MOAH Food Testing · 1 · The risk",
           "client": "Vimta Labs",
           "image": "images/works/pf-vimta-c-mosh-01.jpg"
         },
         {
-          "title": "2 · Our solutions",
+          "title": "MOSH & MOAH Food Testing · 2 · Our solutions",
           "client": "Vimta Labs",
           "image": "images/works/pf-vimta-c-mosh-02.jpg"
-        }
-      ]
-    },
-    {
-      "id": "vimta-video",
-      "section": "vimta",
-      "group": "v-video",
-      "title": "Animated Posts · Sankranti",
-      "client": "Vimta Labs",
-      "description": "Animated festive post for Sankranti — kites fly in and the greeting builds up over the harvest scene.",
-      "tools": "After Effects, Photoshop",
-      "year": "2026",
-      "layout": "grid",
-      "fit": false,
-      "items": [
-        {
-          "title": "Sankranti Subhakanshalu · animated post",
-          "client": "Vimta Labs",
-          "image": "images/works/pf-vimta-video-01.jpg",
-          "video": "images/videos/vimta-sankranti.mp4"
         }
       ]
     },
