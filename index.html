@@ -137,7 +137,7 @@ a{color:inherit}
 .tool i{width:42px;height:42px;border-radius:10px;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:16px}
 
 /* WORK */
-.work{padding-block:56px 20px}.vimta .vlead{max-width:640px;margin-top:10px;opacity:.75;line-height:1.6}.vsub{margin-top:40px}.masonry.rows{columns:auto!important;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:start}.masonry.rows .mitem{margin:0!important}@media(max-width:900px){.masonry.rows{grid-template-columns:repeat(2,1fr)}}.vsub-h{display:flex;align-items:baseline;gap:12px;margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid rgba(127,127,127,.2)}.vsub-h h3{font-size:1.35rem;margin:0}.vsub-h small{opacity:.6;font-weight:600}
+.work{padding-block:56px 20px}.vimta .vlead{max-width:640px;margin-top:10px;opacity:.75;line-height:1.6}.vsub{margin-top:40px}.work.motion{padding-bottom:90px}.motion .vlead{max-width:640px;margin-top:10px;opacity:.75;line-height:1.6}.mgrid{columns:4;column-gap:16px}.mgrid .vtile{break-inside:avoid;margin:0 0 16px!important}.mgrid .vtile{position:relative;margin:0;display:block;width:100%;border-radius:16px;overflow:hidden}.mgrid .vtile video,.mgrid .vtile img{width:100%;display:block}.mgrid .vcap{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;font-size:.8rem;font-weight:600;color:#fff;text-align:left;background:linear-gradient(transparent,rgba(0,0,0,.65))}@media(max-width:900px){.mgrid{columns:2}}.masonry.rows{columns:auto!important;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:start}.masonry.rows .mitem{margin:0!important}@media(max-width:900px){.masonry.rows{grid-template-columns:repeat(2,1fr)}}.vsub-h{display:flex;align-items:baseline;gap:12px;margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid rgba(127,127,127,.2)}.vsub-h h3{font-size:1.35rem;margin:0}.vsub-h small{opacity:.6;font-weight:600}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
 .chip{font-family:inherit;font-size:12.5px;font-weight:600;color:var(--muted);background:var(--card);border:1px solid var(--line);border-radius:30px;padding:8px 14px;cursor:pointer;display:inline-flex;gap:6px;align-items:center;transition:color .25s,background .25s,border-color .25s,transform .25s var(--ease)}
 .chip small{font-size:11px;color:var(--violet);font-weight:700}
@@ -486,6 +486,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="wrap">
     <a class="logo" href="#top"><i>DB</i>Devender Babu</a>
     <ul>
+      <li><a href="#motion">Videos</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#tools">Tools</a></li>
       <li><a href="#work">Work</a></li>
@@ -526,6 +527,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
   <div style="height:70px" aria-hidden="true"></div>
 </header>
+
+<section class="work motion" id="motion">
+  <div class="wrap">
+    <div class="sec-head row rv">
+      <div><span class="pill">Motion graphics &amp; videos</span><h2>Motion graphics &amp; videos</h2><p class="vlead">Animated posts, reels and video edits for clients. <b id="mcount"></b></p></div>
+    </div>
+    <div class="mgrid" id="mgrid"></div>
+  </div>
+</section>
 
 <section class="about" id="about">
   <div class="wrap">
@@ -734,7 +744,7 @@ const PROJECTS=(PJ.projects||[]).map((p,i)=>{
   q.video=q.items.length>0&&q.items.every(x=>x.v);
   return q;
 });
-const ALLP=PROJECTS.filter(p=>p.items.length),LIVE=ALLP.filter(p=>p.sec!=='vimta'),VLIVE=ALLP.filter(p=>p.sec==='vimta');window.ALLP=ALLP;
+const ALLP=PROJECTS.filter(p=>p.items.length),LIVE=ALLP.filter(p=>p.sec!=='vimta'&&p.g!=='motion'),MLIVE=ALLP.filter(p=>p.g==='motion'),VLIVE=ALLP.filter(p=>p.sec==='vimta');window.ALLP=ALLP;
 const GROUPS=[['all','All projects'],['social','Social media'],['brand','Branding & illustration'],['print','Print & outdoor'],['digital','Digital'],['motion','Motion & video']].filter(([k])=>k==='all'||LIVE.some(p=>p.g===k));
 const pgrid=document.getElementById('pgrid'),fil=document.getElementById('filters');
 let group='all',shownP=[];
@@ -785,6 +795,22 @@ function renderP(anim,L,G,grid){
   });
 }
 renderP(false);
+
+
+/* Motion graphics & videos: every video shown directly, top of the page */
+(function(){
+  const sec=document.getElementById('motion'),g=document.getElementById('mgrid');if(!sec)return;
+  const V=[];MLIVE.forEach(p=>p.items.forEach(it=>V.push(it)));
+  if(!V.length){sec.hidden=true;const l=document.querySelector('a[href="#motion"]');l&&l.parentNode.remove();return;}
+  document.getElementById('mcount').textContent=V.length+(V.length>1?' videos':' video');
+  V.forEach((it,i)=>{
+    const b=document.createElement('button');b.type='button';b.className='mitem vtile';b.setAttribute('aria-label','Play '+it.t);
+    if(it.v){const v=document.createElement('video');v.src=it.v;if(it.poster)v.poster=it.poster;v.muted=true;v.loop=true;v.playsInline=true;v.autoplay=true;v.preload='metadata';b.appendChild(v);b.insertAdjacentHTML('beforeend',playIc);}
+    else{const im=document.createElement('img');im.loading='lazy';im.src=it.s;im.alt=it.t;b.appendChild(im);}
+    const c=document.createElement('span');c.className='vcap';c.textContent=it.t;b.appendChild(c);
+    b.onclick=()=>openLb(V,i);g.appendChild(b);
+  });
+})();
 
 /* Vimta Labs section: one section, a sub-section per kind of work */
 (function(){

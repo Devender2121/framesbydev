@@ -995,18 +995,78 @@
       "id": "motion",
       "group": "motion",
       "title": "Motion Graphics & Videos",
-      "client": "Reels, ads and animated posts",
-      "description": "Animated social posts, reels and video edits made in After Effects and Premiere Pro.",
+      "client": "Vimta Labs, Sanjivi Hospitals, Gothic Homes, Vaishno Ventures",
+      "description": "Animated festive posts, health explainer reels and event highlight videos for clients.",
       "tools": "After Effects, Premiere Pro",
-      "year": "2020 – 2025",
+      "year": "2024 – 2026",
       "layout": "grid",
       "fit": false,
       "items": [
         {
-          "title": "Vimta Labs · Sankranti animated post",
+          "title": "Vimta Labs · Happy Holi",
+          "client": "Vimta Labs",
+          "image": "images/works/pf-motion-vimta-holi.jpg",
+          "video": "images/videos/vimta-holi.mp4"
+        },
+        {
+          "title": "Vimta Labs · Republic Day",
+          "client": "Vimta Labs",
+          "image": "images/works/pf-motion-vimta-republic-day.jpg",
+          "video": "images/videos/vimta-republic-day.mp4"
+        },
+        {
+          "title": "Vimta Labs · Dussehra",
+          "client": "Vimta Labs",
+          "image": "images/works/pf-motion-vimta-dussehra.jpg",
+          "video": "images/videos/vimta-dussehra.mp4"
+        },
+        {
+          "title": "Vimta Labs · Sankranti",
           "client": "Vimta Labs",
           "image": "images/works/pf-vimta-video-01.jpg",
           "video": "images/videos/vimta-sankranti.mp4"
+        },
+        {
+          "title": "Vimta Labs · Vimta Cricket League",
+          "client": "Vimta Labs",
+          "image": "images/works/pf-motion-vimta-cricket-league.jpg",
+          "video": "images/videos/vimta-cricket-league.mp4"
+        },
+        {
+          "title": "Vimta Labs · Employee event highlights",
+          "client": "Vimta Labs",
+          "image": "images/works/pf-motion-vimta-event.jpg",
+          "video": "images/videos/vimta-event.mp4"
+        },
+        {
+          "title": "Sanjivi Hospitals · Robotic joint replacement",
+          "client": "Sanjivi Hospitals",
+          "image": "images/works/pf-motion-sanjivi-robotic-knee.jpg",
+          "video": "images/videos/sanjivi-robotic-knee.mp4"
+        },
+        {
+          "title": "Sanjivi Hospitals · Kidney health",
+          "client": "Sanjivi Hospitals",
+          "image": "images/works/pf-motion-sanjivi-kidney.jpg",
+          "video": "images/videos/sanjivi-kidney.mp4"
+        },
+        {
+          "title": "Sanjivi Hospitals · Chlorine in drinking water",
+          "client": "Sanjivi Hospitals",
+          "image": "images/works/pf-motion-sanjivi-chlorine.jpg",
+          "video": "images/videos/sanjivi-chlorine.mp4"
+        },
+        {
+          "title": "Gothic Homes · Independence Day",
+          "client": "Gothic Homes",
+          "image": "images/works/pf-motion-gothic-independence-day.jpg",
+          "video": "images/videos/gothic-independence-day.mp4"
+        },
+        {
+          "title": "Vaishno Ventures · Vinayaka Chavithi",
+          "client": "Vaishno Ventures",
+          "image": "images/works/pf-motion-vaishno-vinayaka-chavithi.jpg",
+          "video": "images/videos/vaishno-vinayaka-chavithi.mp4"
         }
       ]
     },
