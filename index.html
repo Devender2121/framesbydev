@@ -137,7 +137,7 @@ a{color:inherit}
 .tool i{width:42px;height:42px;border-radius:10px;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:16px}
 
 /* WORK */
-.work{padding-block:56px 20px}
+.work{padding-block:56px 20px}.vimta .vlead{max-width:640px;margin-top:10px;opacity:.75;line-height:1.6}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
 .chip{font-family:inherit;font-size:12.5px;font-weight:600;color:var(--muted);background:var(--card);border:1px solid var(--line);border-radius:30px;padding:8px 14px;cursor:pointer;display:inline-flex;gap:6px;align-items:center;transition:color .25s,background .25s,border-color .25s,transform .25s var(--ease)}
 .chip small{font-size:11px;color:var(--violet);font-weight:700}
@@ -489,6 +489,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <li><a href="#about">About</a></li>
       <li><a href="#tools">Tools</a></li>
       <li><a href="#work">Work</a></li>
+      <li><a href="#vimta">Vimta</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -580,6 +581,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     </div>
     <div class="filters" role="group" aria-label="Filter by category" id="filters"></div>
     <div class="pgrid" id="pgrid"></div>
+  </div>
+</section>
+<section class="work vimta" id="vimta">
+  <div class="wrap">
+    <div class="sec-head row rv">
+      <div><span class="pill">Client spotlight · Vimta Labs</span><h2>Vimta · Social media &amp; printing works</h2><p class="vlead">Two years of in-house design for Vimta Labs, a contract research and testing organisation in Hyderabad: event campaigns, technical carousels, animated posts, flyers, brochures, stalls and event branding.</p></div>
+    </div>
+    <div class="filters" role="group" aria-label="Filter Vimta work" id="vfilters"></div>
+    <div class="pgrid" id="vgrid"></div>
   </div>
 </section>
 
@@ -720,12 +730,12 @@ function main(SITE,PJ,BR){
 const BRANDS=(BR.brands||[]).map(b=>({n:b.name,ind:b.industry||'',head:b.headline||'',slug:(b.website||'').replace(/^https?:\/\//,'').replace(/^www\./,'').replace(/\.[a-z.]+$/,'')||'brand',site:b.website||'',logo:b.logo,white:b.logo_white||b.logo,p:b.primary||'#333333',d:b.dark||'#111111',a:b.accent||'#999999',t:b.tint||'#f5f5f5',set:(b.mockups&&b.mockups.length?b.mockups:['card','letter','sign','post'])}));
 const PROJECTS=(PJ.projects||[]).map((p,i)=>{
   const items=(p.items||[]).map(it=>({t:it.title||'',cl:it.client||p.client||'',s:it.image||'',o:it.original||'',v:it.video||'',poster:it.video?it.image:''})).filter(x=>x.s||x.v);
-  const q={id:p.id||('p'+i),g:p.group||'social',t:p.title||'',cl:p.client||'',d:p.description||'',tools:p.tools||'',yr:p.year||'',layout:p.layout||'grid',fit:!!p.fit,items};
+  const q={id:p.id||('p'+i),g:p.group||'social',t:p.title||'',cl:p.client||'',d:p.description||'',tools:p.tools||'',yr:p.year||'',layout:p.layout||'grid',fit:!!p.fit,sec:p.section||'',items};
   if(q.layout==='brands'&&!items.length)q.items=BRANDS.map(b=>({t:b.n,cl:b.ind,s:b.logo}));
   q.video=q.items.length>0&&q.items.every(x=>x.v);
   return q;
 });
-const LIVE=PROJECTS.filter(p=>p.items.length);
+const ALLP=PROJECTS.filter(p=>p.items.length),LIVE=ALLP.filter(p=>p.sec!=='vimta'),VLIVE=ALLP.filter(p=>p.sec==='vimta');window.ALLP=ALLP;
 const GROUPS=[['all','All projects'],['social','Social media'],['brand','Branding & illustration'],['print','Print & outdoor'],['digital','Digital'],['motion','Motion & video']].filter(([k])=>k==='all'||LIVE.some(p=>p.g===k));
 const pgrid=document.getElementById('pgrid'),fil=document.getElementById('filters');
 let group='all',shownP=[];
@@ -755,9 +765,10 @@ function attachSlider(card){
 }
 
 function thumb(it){return it.s||it.poster||''}
-function renderP(anim){
-  shownP=LIVE.filter(p=>group==='all'||p.g===group);
-  pgrid.innerHTML='';
+function renderP(anim,L,G,grid){
+  L=L||LIVE;G=G===undefined?group:G;grid=grid||pgrid;
+  shownP=L.filter(p=>G==='all'||p.g===G);
+  grid.innerHTML='';
   shownP.forEach((p,i)=>{
     const b=document.createElement('button');b.type='button';
     b.className='proj'+(p.fit?' contain':'')+(anim?' in':'');
@@ -771,10 +782,26 @@ function renderP(anim){
     b.querySelector('.tags span:last-child').textContent=p.tools.split(',')[0];
     attachSlider(b);
     b.onclick=()=>openP(p);
-    pgrid.appendChild(b);
+    grid.appendChild(b);
   });
 }
 renderP(false);
+
+/* Vimta Labs section: its own filters and grid, same cards and viewer */
+(function(){
+  const sec=document.getElementById('vimta'),vg=document.getElementById('vgrid'),vf=document.getElementById('vfilters');
+  if(!sec)return; if(!VLIVE.length){sec.hidden=true;const l=document.querySelector('a[href="#vimta"]');l&&l.parentNode.remove();return;}
+  const VG=[['all','All Vimta work'],['v-social','Social media posts'],['v-carousel','Carousels'],['v-video','Videos'],['v-print','Printing works']].filter(([k])=>k==='all'||VLIVE.some(p=>p.g===k));
+  let vgrp='all';
+  VG.forEach(([k,l])=>{
+    const L=k==='all'?VLIVE:VLIVE.filter(p=>p.g===k),n=L.reduce((a,p)=>a+p.items.length,0);
+    const b=document.createElement('button');b.type='button';b.className='chip';
+    b.innerHTML=l+' <small>'+n+'</small>';b.setAttribute('aria-pressed',k==='all');
+    b.onclick=()=>{vgrp=k;vf.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));renderP(true,VLIVE,vgrp,vg)};
+    vf.appendChild(b);
+  });
+  renderP(false,VLIVE,'all',vg);
+})();
 
 
 
@@ -846,7 +873,7 @@ function makeSpin(it,i){
 const pv=document.getElementById('pv'),pvm=document.getElementById('pvm');let curP=null,lastFocus=null;
 function openP(p){
   curP=p;if(pv.hidden)lastFocus=document.activeElement;
-  document.getElementById('pvcat').textContent=GROUPS.find(g=>g[0]===p.g)[1];
+  document.getElementById('pvcat').textContent=(GROUPS.concat([['v-social','Vimta · Social media'],['v-carousel','Vimta · Carousel'],['v-video','Vimta · Video'],['v-print','Vimta · Printing works']]).find(g=>g[0]===p.g)||['',''])[1];
   document.getElementById('pvt').textContent=p.t;
   document.getElementById('pvd').textContent=p.d;
   document.getElementById('pvcount').textContent=p.items.length+(p.video?' videos':p.layout==='brands'?' brands':' designs');
@@ -868,7 +895,7 @@ function openP(p){
 }
 function closeP(){pv.hidden=true;pvm.querySelectorAll('.spin').forEach(s=>s._stop&&s._stop());pvm.innerHTML='';document.body.style.overflow='';lastFocus&&lastFocus.focus();}
 document.getElementById('pvback').onclick=closeP;
-function stepP(d){const i=LIVE.indexOf(curP);openP(LIVE[(i+d+LIVE.length)%LIVE.length]);}
+function stepP(d){const L=curP&&curP.sec==='vimta'?VLIVE:LIVE,i=L.indexOf(curP);openP(L[(i+d+L.length)%L.length]);}
 document.getElementById('pvnext').onclick=()=>stepP(1);
 document.getElementById('pvprev').onclick=()=>stepP(-1);
 
@@ -933,7 +960,7 @@ function applySite(S,LIVE){
   document.querySelectorAll('[data-link=whatsapp]').forEach(a=>{if(c.whatsapp)a.href='https://wa.me/'+String(c.whatsapp).replace(/\D/g,'')});
   document.querySelectorAll('[data-link=behance]').forEach(a=>{if(c.behance)a.href=c.behance});
   if(S.character&&S.character.length){document.getElementById('aboutPic').src=S.character[0];}
-  const total=LIVE.reduce((n,p)=>n+p.items.length,0);
+  const total=(window.ALLP||LIVE).reduce((n,p)=>n+p.items.length,0);
   if(S.stats&&S.stats.length)document.getElementById('statsBox').innerHTML=S.stats.slice(0,4).map((s,i)=>'<div class="stat s'+(i+1)+'"><b>'+esc(s.value==='auto'?total:s.value)+'</b><p>'+esc(s.label)+'</p><span class="em" aria-hidden="true">'+esc(s.icon||'')+'</span></div>').join('');
   if(S.tools&&S.tools.length)document.getElementById('toolGrid').innerHTML=S.tools.map(x=>'<div class="tool"><i style="background:'+esc(x.bg||'#F2EEFF')+';color:'+esc(x.fg||'#7C3AED')+'">'+esc(x.short||'')+'</i>'+esc(x.name)+'</div>').join('');
   if(S.achievements&&S.achievements.length)document.getElementById('achList').innerHTML=S.achievements.map(x=>'<div><i>'+esc(x.icon||'★')+'</i><p><b>'+esc(x.title)+'</b><span>'+esc(x.text)+'</span></p></div>').join('');
