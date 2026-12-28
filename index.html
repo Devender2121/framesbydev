@@ -486,7 +486,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="wrap">
     <a class="logo" href="#top"><i>DB</i>Devender Babu</a>
     <ul>
-      <li><a href="#motion">Videos</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#tools">Tools</a></li>
       <li><a href="#work">Work</a></li>
@@ -528,14 +527,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div style="height:70px" aria-hidden="true"></div>
 </header>
 
-<section class="work motion" id="motion">
-  <div class="wrap">
-    <div class="sec-head row rv">
-      <div><span class="pill">Motion graphics &amp; videos</span><h2>Motion graphics &amp; videos</h2><p class="vlead">Animated posts, reels and video edits for clients. <b id="mcount"></b></p></div>
-    </div>
-    <div class="mgrid" id="mgrid"></div>
-  </div>
-</section>
 
 <section class="about" id="about">
   <div class="wrap">
@@ -744,7 +735,7 @@ const PROJECTS=(PJ.projects||[]).map((p,i)=>{
   q.video=q.items.length>0&&q.items.every(x=>x.v);
   return q;
 });
-const ALLP=PROJECTS.filter(p=>p.items.length),LIVE=ALLP.filter(p=>p.sec!=='vimta'&&p.g!=='motion'),MLIVE=ALLP.filter(p=>p.g==='motion'),VLIVE=ALLP.filter(p=>p.sec==='vimta');window.ALLP=ALLP;
+const ALLP=PROJECTS.filter(p=>p.items.length),LIVE=ALLP.filter(p=>p.sec!=='vimta'),MLIVE=[],VLIVE=ALLP.filter(p=>p.sec==='vimta');window.ALLP=ALLP;
 const GROUPS=[['all','All projects'],['social','Social media'],['brand','Branding & illustration'],['print','Print & outdoor'],['digital','Digital'],['motion','Motion & video']].filter(([k])=>k==='all'||LIVE.some(p=>p.g===k));
 const pgrid=document.getElementById('pgrid'),fil=document.getElementById('filters');
 let group='all',shownP=[];
